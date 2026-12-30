@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Đặt in 3D Clicker khắc tên CLB/Khoa và móc khóa nhựa PLA theo yêu cầu tại Thủ Đức, TP.HCM - Tự động báo giá và ưu đãi đơn nhóm.">
+    <title>Đặt In 3D Theo Yêu Cầu</title>
+    <link rel="icon" href="../images/favicon.png">
+    <link rel="stylesheet" href="../css/vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/custom-order.css">
+</head>
+<body>
+        <header>
+<div class="dau-trang">
+            <div class="container">
+                <div class="row align-items-center g-3">
+                    <div class="col-12 col-lg-3 text-center text-lg-start">
+                        <a href="../index.html" class="khung-logo">
+                            <img src="../images/logo-nav.png" alt="Logo Clicker &amp; KeyChain 3D" class="logo-tron">
+                            <span class="ten-shop">CLICKER &amp; KEYCHAIN 3D</span>
+                        </a>
+                    </div>
+
+                    <div class="col-12 col-lg-4">
+                        <form class="khung-tim" action="products.html" method="get" onsubmit="return handleHeaderSearch(event)">
+                            <span class="kinh-lup-trai" aria-hidden="true">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                            </span>
+                            <input type="search" id="o-tim-sp" name="q" class="o-nhap-tim" placeholder="Nhập từ khóa tìm rồng, chồn, UTE, CTXH..." aria-label="Tìm kiếm sản phẩm">
+                            <button type="submit" class="nut-tim" aria-label="Tìm kiếm">
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                            </button>
+                        </form>
+                    </div>
+
+                    <div class="col-12 col-lg-5">
+                        <div class="goc-phai">
+                            <a href="cart.html" class="nut-gio">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                                <span>Giỏ hàng</span>
+                                <span class="so-gio dem-gio">0</span>
+                            </a>
+</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <nav class="navbar navbar-expand-lg menu-xanh sticky-top" aria-label="Điều hướng chính">
+            <div class="container">
+                <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#menu-chinh" aria-controls="menu-chinh" aria-expanded="false" aria-label="Mở menu điều hướng">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu-chinh">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="../index.html">TRANG CHỦ</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">GIỚI THIỆU</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="products.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">MÓC KHÓA &amp; CLICKER 3D</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="products.html">Tất cả sản phẩm (6 mẫu)</a></li>
+                                <li><a class="dropdown-item" href="products.html?cat=keychain">Móc khóa 3D (30.000 VND)</a></li>
+                                <li><a class="dropdown-item" href="products.html?cat=clicker">Clicker cơ học (40.000 VND)</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="product-detail.html?id=ck-ute">Chi tiết mẫu Clicker UTE</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="custom-order.html">ĐẶT IN THEO YÊU CẦU</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="news.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">TIN TỨC &amp; HỖ TRỢ</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="news.html">Tin tức &amp; Kiến thức In 3D</a></li>
+                                <li><a class="dropdown-item" href="faq.html">Hỏi đáp &amp; Chính sách bảo hành</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">LIÊN HỆ</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+                <section class="pt-4 pb-1">
+            <div class="container">
+                <div class="thanh-muc mb-0">
+                    <div class="ten-muc">
+                        <span class="dau-cong">+</span>
+                        <h1 class="h6 fw-bold text-white mb-0 text-uppercase">Đặt In 3D Theo Cá Nhân Hóa</h1>
+                    </div>
+                    <a href="../index.html" class="xem-them">TRANG CHỦ</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-12 col-lg-7">
+                        <div class="hop-form">
+                            <span class="chu-nho-tren">Biểu mẫu đặt gia công 3D</span>
+                            <h2 class="h4 mb-3">Gửi Yêu Cầu Thiết Kế Riêng Của Bạn</h2>
+                            <p class="small text-muted mb-4">Điền thông tin mẫu bạn muốn in.</p>
+
+                            <div id="bao-dat-in-ok" class="alert alert-success" style="display: none;"></div>
+
+                            <form id="form-dat-in" name="form-dat-in" action="#" method="post" onsubmit="return validateCustomOrderForm(event)" novalidate>
+                                <div class="row g-3">
+                                    <div class="col-12 col-md-6">
+                                        <label for="ten-khach-in" class="form-label fw-semibold">Họ và tên người đặt *</label>
+                                        <input type="text" class="form-control" id="ten-khach-in" name="ten-khach-in" placeholder="Nhập họ và tên">
+                                        <div class="chu-bao-loi" id="loi-ten-dat-in"></div>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <label for="sdt-khach-in" class="form-label fw-semibold">Số điện thoại *</label>
+                                        <input type="text" class="form-control" id="sdt-khach-in" name="sdt-khach-in" placeholder="VD: 0123456789">
+                                        <div class="chu-bao-loi" id="loi-sdt-dat-in"></div>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="email-khach-in" class="form-label fw-semibold">Địa chỉ Email nhận mô hình xem trước *</label>
+                                        <input type="email" class="form-control" id="email-khach-in" name="email-khach-in">
+                                        <div class="chu-bao-loi" id="loi-email-dat-in"></div>
+                                    </div>
+
+                                    <div class="col-12 col-md-6">
+                                        <label for="loai-dat-in" class="form-label fw-semibold">Loại sản phẩm đặt in *</label>
+                                        <select class="form-select" id="loai-dat-in" name="loai-dat-in" onchange="calculateCustomEstimate()">
+                                            <option value="clicker">Clicker</option>
+                                            <option value="keychain">Móc Khóa</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <label for="sl-dat-in" class="form-label fw-semibold">Số lượng cần in *</label>
+                                        <input type="number" class="form-control" id="sl-dat-in" name="sl-dat-in" value="1" min="1" max="500" oninput="calculateCustomEstimate()">
+                                        <div class="chu-bao-loi" id="loi-sl-dat-in"></div>
+                                    </div>
+
+                                    <div class="col-12">
+                                        <label for="chu-khac-in" class="form-label fw-semibold">Ký tự muốn in trên Clicker / Tên mẫu móc khóa *</label>
+                                        <input type="text" class="form-control" id="chu-khac-in" name="chu-khac-in">
+                                        <div class="chu-bao-loi" id="loi-chu-khac-in"></div>
+                                    </div>
+
+                                    <div class="col-12">
+                                        <label class="form-label fw-semibold d-block">Sợi nhựa PLA yêu thích:</label>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="plaColor" id="mau-do-ngoc" value="red-teal" checked>
+                                            <label class="form-check-label" for="mau-do-ngoc">Đỏ - Xanh</label>
+                                        </div>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="plaColor" id="mau-xanh-duong-ngoc" value="blue-teal">
+                                            <label class="form-check-label" for="mau-xanh-duong-ngoc">Xanh Dương - Xanh</label>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-12">
+                                        <label class="form-label fw-semibold d-block">Tùy chọn phụ kiện đi kèm (Miễn phí):</label>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" id="phu-kien-day-du" name="accessory" value="paracord" checked>
+                                            <label class="form-check-label" for="phu-kien-day-du">Dây đeo tay</label>
+                                        </div>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" id="phu-kien-khoen" name="accessory" value="ring" checked>
+                                            <label class="form-check-label" for="phu-kien-khoen">Khoen móc khóa inox</label>
+                                        </div>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" id="phu-kien-thiep" name="accessory" value="giftcard">
+                                            <label class="form-check-label" for="phu-kien-thiep">Thiệp quà tặng CLB</label>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-12">
+                                        <label for="tep-stl-dat-in" class="form-label fw-semibold">Đính kèm file mẫu (.STL / .PNG / .JPG - Không bắt buộc):</label>
+                                        <input type="file" class="form-control" id="tep-stl-dat-in" name="tep-stl-dat-in" accept=".stl,.obj,.png,.jpg,.jpeg">
+                                    </div>
+
+                                    <div class="col-12">
+                                        <label for="ghi-chu-dat-in" class="form-label fw-semibold">Ghi chú thêm về loại Switch hoặc thời gian nhận:</label>
+                                        <textarea class="form-control" id="ghi-chu-dat-in" name="ghi-chu-dat-in" rows="3" placeholder="VD: Dùng Blue Switch tiếng to,..."></textarea>
+                                    </div>
+
+                                    <div class="col-12">
+                                        <div class="p-3 rounded-0 bg-light border d-flex justify-content-between align-items-center">
+                                            <span class="fw-semibold">Chi phí dự kiến tạm tính:</span>
+                                            <span class="fs-5 fw-bold text-primary" id="gia-du-kien">40.000 VND</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-12 d-flex gap-2 pt-2">
+                                        <button type="submit" class="btn btn-primary fw-bold px-4">Gửi Yêu Cầu Đặt In</button>
+                                        <button type="reset" class="btn btn-outline-secondary" onclick="setTimeout(calculateCustomEstimate, 50)">Nhập Lại</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-5">
+                        <aside>
+                            <div class="hop-ben-hong">
+                                <h3 class="h5 mb-3">Bảng Giá Ưu Đãi</h3>
+                                <table class="table table-bordered table-sm bg-white mb-0">
+                                    <thead class="table-dark">
+                                        <tr>
+                                            <th>Phân loại</th>
+                                            <th>Số lượng</th>
+                                            <th>Đơn giá</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td rowspan="2" class="align-middle fw-semibold">Móc Khóa 3D</td>
+                                            <td>1 – 9 món</td>
+                                            <td>30.000 VND</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Từ 10 món</td>
+                                            <td class="text-success fw-bold">27.000 VND (-10%)</td>
+                                        </tr>
+                                        <tr>
+                                            <td rowspan="2" class="align-middle fw-semibold">Clicker</td>
+                                            <td>1 – 9 món</td>
+                                            <td>40.000 VND</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Từ 10 món</td>
+                                            <td class="text-success fw-bold">36.000 VND (-10%)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="hop-ben-hong">
+                                <h3 class="h5 mb-3">Mẫu Thực Tế</h3>
+                                <div class="row g-2">
+                                    <div class="col-6">
+                                        <img src="../images/clicker-ute.jpg" alt="Mẫu Clicker UTE" class="img-fluid rounded-0 border">
+                                        <small class="d-block text-center mt-1 fw-semibold">Mẫu Clicker UTE</small>
+                                    </div>
+                                    <div class="col-6">
+                                        <img src="../images/clicker-ctxh.jpg" alt="Mẫu Clicker CTXH" class="img-fluid rounded-0 border">
+                                        <small class="d-block text-center mt-1 fw-semibold">Mẫu Clicker CTXH</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </aside>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="chan-trang">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <img src="../images/logo-nav.png" alt="Logo Clicker &amp; KeyChain 3D" width="44" height="44" class="rounded-0 bg-white p-1">
+                        <div>
+                            <strong class="text-white d-block">Clicker &amp; KeyChain 3D</strong>
+                        </div>
+                    </div>
+</div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <h5>Liên kết nhanh</h5>
+                    <ul class="link-chan">
+                        <li><a href="../index.html">Trang chủ</a></li>
+                        <li><a href="about.html">Giới thiệu</a></li>
+                        <li><a href="products.html">Danh sách sản phẩm</a></li>
+                        <li><a href="custom-order.html">Đặt in theo yêu cầu</a></li>
+                        <li><a href="cart.html">Giỏ hàng của bạn</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <h5>Hỗ trợ khách hàng</h5>
+                    <ul class="link-chan">
+                        <li><a href="news.html">Kiến thức nhựa PLA</a></li>
+                        <li><a href="faq.html">Câu hỏi thường gặp</a></li>
+                        <li><a href="faq.html#chinh-sach-doi-tra">Chính sách bảo hành</a></li>
+                        <li><a href="contact.html">Liên hệ</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-lg-4">
+                    <h5>Thông tin Liên hệ &amp; Nhóm Thực Hiện</h5>
+                    <ul class="list-unstyled small mb-3">
+</ul>
+                    <div class="p-2 rounded-0 bg-dark bg-opacity-50 border border-secondary small">
+                        <strong class="text-info d-block mb-1">Đồ án Thiết kế Web (WEDE330484E)</strong>
+                        1. Nguyễn Trung Hiếu - MSSV: 25124018<br>
+                        2. Phún Thu Hà - MSSV: 25124013<br>
+                        3. Nguyễn Thị Minh Phúc - MSSV: 25124044
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button type="button" id="nut-len-troi" title="Lên đầu trang" aria-label="Cuộn lên đầu trang">&uarr;</button>
+    <script src="../js/vendor/bootstrap.bundle.min.js"></script>
+    <script src="../js/common.js"></script>
+    <script src="../js/custom-order.js"></script>
+</body>
+</html>

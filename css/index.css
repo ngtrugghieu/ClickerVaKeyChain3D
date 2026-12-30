@@ -1,0 +1,88 @@
+.banner-bu {
+    width: 100%;
+    overflow: hidden;
+    background-color: #164b9a;
+}
+
+.link-banner {
+    display: block;
+}
+
+.anh-banner {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.nut-xanh-ngoc {
+    background-color: #2ab8a6;
+    color: #041318;
+    font-weight: 700;
+    padding: 10px 20px;
+    border-radius: 0;
+    border: none;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.nut-xanh-ngoc:hover {
+    background-color: #4fd1c5;
+    color: #041318;
+    transform: translateY(-2px);
+}
+
+.nut-vien-trang {
+    background-color: rgba(255, 255, 255, 0.07);
+    color: #ffffff;
+    font-weight: 700;
+    padding: 10px 20px;
+    border-radius: 0;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.2s ease;
+}
+
+.nut-vien-trang:hover {
+    background-color: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+}
+
+.gia-xanh { color: #4fd1c5; }
+.gia-hong { color: #ff7b7b; }
+
+.hop-bam-choi {
+    background-color: #0b162a;
+    color: #ffffff;
+    border-radius: 0;
+    padding: 26px;
+    border: 1px solid rgba(79, 209, 197, 0.3);
+}
+
+.nut-ban-phim {
+    width: 64px;
+    height: 64px;
+    border-radius: 0;
+    border: 3px solid #4fd1c5;
+    background-color: #f8fafc;
+    color: #0b162a;
+    font-size: 22px;
+    font-weight: 800;
+    box-shadow: 0 5px 0 #0d9488;
+    cursor: pointer;
+    transition: transform 0.08s ease, box-shadow 0.08s ease;
+}
+
+.nut-ban-phim.nut-do {
+    border-color: #ef5350;
+    color: #c62828;
+    box-shadow: 0 5px 0 #b71c1c;
+}
+
+.nut-ban-phim:active,
+.nut-ban-phim.bi-an {
+    transform: translateY(4px);
+    box-shadow: 0 1px 0 #0d9488;
+}

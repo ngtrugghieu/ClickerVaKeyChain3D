@@ -1,0 +1,43 @@
+.khung-bang {
+    border: 1px solid #dcdcdc;
+    border-radius: 0;
+    overflow: hidden;
+    background-color: #ffffff;
+}
+
+.bang-xanh thead th {
+    background-color: #00529b;
+    color: #ffffff;
+    font-weight: 700;
+    border: none;
+    padding: 12px 14px;
+}
+
+.cum-sl {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid #dcdcdc;
+}
+
+.nut-tang-giam {
+    background-color: #f3f4f6;
+    border: none;
+    width: 30px;
+    height: 30px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.so-mua {
+    width: 42px;
+    height: 30px;
+    text-align: center;
+    border: none;
+    font-weight: 700;
+}
+
+@media only screen and (max-width: 767px) {
+    #than-bang-gio td:first-child {
+        min-width: 240px;
+    }
+}

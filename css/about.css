@@ -1,0 +1,23 @@
+.don-float::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+.hinh-noi-trai {
+    float: left;
+    width: 210px;
+    margin: 0 20px 12px 0;
+    border-radius: 0;
+    border: 1px solid #dcdcdc;
+    padding: 6px;
+    background-color: #ffffff;
+}
+
+@media only screen and (max-width: 767px) {
+    .hinh-noi-trai {
+        float: none;
+        width: 100%;
+        margin: 0 0 14px 0;
+    }
+}

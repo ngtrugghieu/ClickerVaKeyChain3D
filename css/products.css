@@ -1,0 +1,48 @@
+.xem-kieu-list .o-sp {
+    width: 100% !important;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+
+.xem-kieu-list .khung-anh {
+    width: 220px;
+    height: 155px;
+    margin-bottom: 0;
+    flex-shrink: 0;
+}
+
+.xem-kieu-list .dong-gia,
+.xem-kieu-list .cum-nut {
+    text-align: left;
+    justify-content: flex-start;
+}
+
+.nut-loc {
+    background-color: #ffffff;
+    color: #222222;
+    border: 1px solid #d1d5db;
+    border-radius: 0;
+    padding: 6px 14px;
+    font-size: 13.5px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.nut-loc.active,
+.nut-loc:hover {
+    background-color: #00529b;
+    color: #ffffff;
+    border-color: #00529b;
+}
+
+@media only screen and (max-width: 767px) {
+    .xem-kieu-list .o-sp {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .xem-kieu-list .khung-anh {
+        width: 100%;
+    }
+}
